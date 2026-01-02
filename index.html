@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>𝕯𝕬𝕱 𝕶𝖎𝖓𝖌𝖉𝖔𝖒</title>
+    <style>
+        /* This is the CSS - It makes the site look pretty */
+     body {
+    /* Create a 'shiny' look with a subtle gradient */
+    background: linear-gradient(145deg, #1a1a1a, #000000);
+    background-attachment: fixed; /* Keeps the background still while scrolling */
+    
+    /* Off-white text color */
+header, .header-container { 
+    /* 1. Set the deep green background */
+    background-color: #006400; /* DarkGreen hex code */
+    padding: 20px;
+    text-align: center;
+}
+
+h1.header-text {
+    /* 2. Create the multicolour effect */
+    font-size: 48px;
+    background: linear-gradient(to right, #ff7e5f, #feb47b, #86e3ce); 
+    
+    /* 3. Clip the background to the text */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    
+    /* Fallback for older browsers */
+    display: inline-block; 
+}
+    color: #f5f5f5; 
+    
+    /* Optional: Ensure the background covers the whole screen */
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* Ensure headings also use the off-white color */
+h1, h2, h3, p, li {
+    color: #f5f5f5;
+}
+
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            background: #f4f4f4;
+            margin-top: 2rem;
+        }
+        .button {
+    background-color: #006400; /* DarkGreen Hex Code */
+    color: white;              /* Keeps the text readable */
+    border: none;              /* Optional: removes the default border */
+}
+
+      /* This targets the navigation links specifically */
+a {
+    color: #008000; /* Replace this with your header's exact green hex code */
+    text-decoration: none; /* Optional: removes the underline */
+}
+
+/* To ensure they stay green even after being clicked */
+a:visited {
+    color: #008000;
+}
+
+/* Optional: Make them a little darker or lighter when you hover over them */
+a:hover {
+    color: #006400; 
+}
+
+
+
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>𝕯𝕬𝕱 𝕶𝖎𝖓𝖌𝖉𝖔𝖒</h1>
+        <p>✨𝒲𝑒𝓁𝒸𝑜𝓂𝑒 𝓉𝑜 𝓉𝒽𝑒 𝓀𝒾𝓃𝑔𝒹𝑜𝓂✨</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Work</a>
+        <a href="#">Contact</a>
+        <a href="#">About</a>
+    </nav>
+
+    <div class="container">
+        <h2>About This Project</h2>
+        <p>This is a starting point for your new website. From here, we can add images, change colors, or build out new pages.</p>
+        
+        <p>The web is built on three main pillars:</p>
+        <ul>
+            <li><strong>HTML:</strong> The "bones" or structure of the site.</li>
+            <li><strong>CSS:</strong> The "skin" or the style and layout.</li>
+            <li><strong>JavaScript:</strong> The "brain" or how the site reacts to clicks.</li>
+        </ul>
+
+        <a href="#" class="button">Learn More</a>
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 My Website Design</p>
+    </div>
+
+</body>
+</html>
